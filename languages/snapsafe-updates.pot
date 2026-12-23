@@ -1,0 +1,624 @@
+# Copyright (C) 2026 Shoaib Ud-Din
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-05T03:08:33+00:00\n"
+"Project-Id-Version: SnapSafe Updates 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/snapsafe-updates\n"
+"X-Domain: snapsafe-updates\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: snapsafe-updates.php:3
+#: includes/class-snaps-admin.php:59
+#: includes/class-snaps-admin.php:60
+#: includes/class-snaps-admin.php:603
+msgid "SnapSafe Updates"
+msgstr ""
+
+#. Description of the plugin
+#: snapsafe-updates.php:4
+msgid "Safe WordPress updates. SnapSafe Updates snapshots a plugin or theme before updating it, health-checks the site after the update, warns you if a check fails, and lets you restore any snapshot in one click. Free version — no tracking, no upsells."
+msgstr ""
+
+#. Author of the plugin
+#: snapsafe-updates.php:8
+msgid "Shoaib Ud-Din"
+msgstr ""
+
+#: includes/class-snaps-admin.php:82
+msgid "Create a snapshot and safely update this item? The site will be health-checked afterwards. If a check fails you will be warned and can restore the snapshot manually — nothing is rolled back automatically in the free version."
+msgstr ""
+
+#: includes/class-snaps-admin.php:83
+msgid "Restore this snapshot? Files will be replaced and the DATABASE will be restored to the snapshot moment. Any content changed after the snapshot will be lost."
+msgstr ""
+
+#: includes/class-snaps-admin.php:84
+msgid "Delete this snapshot permanently? You will no longer be able to roll back to it."
+msgstr ""
+
+#: includes/class-snaps-admin.php:85
+msgid "Working… do not close this page."
+msgstr ""
+
+#. translators: %1$s: item slug, %2$d: snapshot id
+#: includes/class-snaps-admin.php:189
+#, php-format
+msgid "SnapSafe Updates health check FAILED after updating %1$s. Nothing was rolled back automatically (free version). Review the site, then restore snapshot #%2$d manually from SnapSafe Updates > Snapshots if the update broke it."
+msgstr ""
+
+#: includes/class-snaps-admin.php:193
+#: includes/class-snaps-admin.php:345
+msgid "SnapSafe Updates: health check failed — review before rolling back"
+msgstr ""
+
+#: includes/class-snaps-admin.php:216
+msgid "SnapSafe Updates on "
+msgstr ""
+
+#: includes/class-snaps-admin.php:234
+#: includes/class-snaps-admin.php:437
+#: includes/class-snaps-admin.php:453
+#: includes/class-snaps-admin.php:468
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: includes/class-snaps-admin.php:242
+msgid "Missing or invalid item."
+msgstr ""
+
+#: includes/class-snaps-admin.php:249
+#: includes/class-snaps-admin.php:379
+msgid "You do not have permission to update themes."
+msgstr ""
+
+#: includes/class-snaps-admin.php:252
+#: includes/class-snaps-admin.php:382
+msgid "You do not have permission to update plugins."
+msgstr ""
+
+#. translators: %d: snapshot id
+#: includes/class-snaps-admin.php:292
+#, php-format
+msgid "Snapshot #%d was taken before the update and is available to restore manually from SnapSafe Updates > Snapshots."
+msgstr ""
+
+#. translators: %1$s: item slug, %2$s: new version, or "latest" if unknown
+#: includes/class-snaps-admin.php:306
+#, php-format
+msgid "Updated %1$s to %2$s."
+msgstr ""
+
+#: includes/class-snaps-admin.php:308
+msgid "latest"
+msgstr ""
+
+#: includes/class-snaps-admin.php:321
+msgid "Warning: the plugin updated but could not be reactivated automatically. Reactivate it manually from Plugins."
+msgstr ""
+
+#: includes/class-snaps-admin.php:322
+msgid "Plugin updated but reactivation failed: activate_plugin() is not available."
+msgstr ""
+
+#. translators: %s: reactivation error message
+#: includes/class-snaps-admin.php:328
+#, php-format
+msgid "Warning: the plugin updated but could not be reactivated automatically (%s). Reactivate it manually from Plugins."
+msgstr ""
+
+#: includes/class-snaps-admin.php:331
+msgid "Plugin updated but reactivation failed: "
+msgstr ""
+
+#: includes/class-snaps-admin.php:333
+msgid "Plugin reactivated after update."
+msgstr ""
+
+#: includes/class-snaps-admin.php:344
+msgid "Update completed, but the health check FAILED. Nothing was rolled back automatically — review the site, then restore the snapshot manually from SnapSafe Updates > Snapshots if the update broke it."
+msgstr ""
+
+#: includes/class-snaps-admin.php:361
+msgid "Updated successfully and all health checks passed."
+msgstr ""
+
+#: includes/class-snaps-admin.php:401
+msgid "Filesystem access is not available (the server needs FTP credentials for updates). Update from Dashboard > Updates instead."
+msgstr ""
+
+#: includes/class-snaps-admin.php:404
+msgid "Could not initialise the filesystem for the update."
+msgstr ""
+
+#: includes/class-snaps-admin.php:414
+msgid "Plugin update failed (upgrader returned false). Check the SnapSafe Updates log."
+msgstr ""
+
+#: includes/class-snaps-admin.php:425
+msgid "Theme update failed (upgrader returned false). Check the SnapSafe Updates log."
+msgstr ""
+
+#: includes/class-snaps-admin.php:441
+#: includes/class-snaps-admin.php:457
+msgid "Missing snapshot id."
+msgstr ""
+
+#: includes/class-snaps-admin.php:447
+msgid "Snapshot restored successfully."
+msgstr ""
+
+#: includes/class-snaps-admin.php:460
+msgid "Snapshot deleted."
+msgstr ""
+
+#: includes/class-snaps-admin.php:462
+msgid "Snapshot could not be deleted."
+msgstr ""
+
+#: includes/class-snaps-admin.php:473
+msgid "Missing item."
+msgstr ""
+
+#. translators: %d: snapshot id
+#: includes/class-snaps-admin.php:483
+#, php-format
+msgid "Snapshot #%d created."
+msgstr ""
+
+#: includes/class-snaps-admin.php:564
+#: includes/class-snaps-admin.php:565
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-snaps-admin.php:570
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: includes/class-snaps-admin.php:604
+msgid "Safe updates: snapshot first, update, health-check, and restore manually if the site breaks. The free version never rolls anything back automatically."
+msgstr ""
+
+#: includes/class-snaps-admin.php:607
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-snaps-admin.php:608
+#: includes/class-snaps-admin.php:620
+#: includes/class-snaps-admin.php:682
+msgid "Snapshots"
+msgstr ""
+
+#: includes/class-snaps-admin.php:609
+msgid "Update Log"
+msgstr ""
+
+#: includes/class-snaps-admin.php:610
+#: includes/class-snaps-admin.php:710
+msgid "Settings"
+msgstr ""
+
+#: includes/class-snaps-admin.php:617
+#: includes/class-snaps-admin.php:660
+msgid "WordPress"
+msgstr ""
+
+#: includes/class-snaps-admin.php:618
+msgid "PHP"
+msgstr ""
+
+#: includes/class-snaps-admin.php:619
+#: includes/class-snaps-admin.php:625
+msgid "Pending updates"
+msgstr ""
+
+#: includes/class-snaps-admin.php:621
+msgid "Last snapshot"
+msgstr ""
+
+#: includes/class-snaps-admin.php:621
+#: includes/class-snaps-admin.php:622
+msgid "None yet"
+msgstr ""
+
+#: includes/class-snaps-admin.php:622
+msgid "Last health check"
+msgstr ""
+
+#: includes/class-snaps-admin.php:627
+msgid "Everything is up to date. Nice work."
+msgstr ""
+
+#: includes/class-snaps-admin.php:629
+msgid "“Safe Update” snapshots the item first, updates it, then health-checks the site. If a check fails, SnapSafe Updates warns you and emails you — you restore the snapshot manually from the Snapshots tab. Nothing is rolled back automatically in the free version."
+msgstr ""
+
+#: includes/class-snaps-admin.php:631
+#: includes/class-snaps-admin.php:758
+msgid "Type"
+msgstr ""
+
+#: includes/class-snaps-admin.php:631
+#: includes/class-snaps-admin.php:693
+#: includes/class-snaps-admin.php:758
+msgid "Item"
+msgstr ""
+
+#: includes/class-snaps-admin.php:631
+msgid "Current"
+msgstr ""
+
+#: includes/class-snaps-admin.php:631
+msgid "Available"
+msgstr ""
+
+#: includes/class-snaps-admin.php:631
+#: includes/class-snaps-admin.php:693
+#: includes/class-snaps-admin.php:758
+msgid "Action"
+msgstr ""
+
+#: includes/class-snaps-admin.php:635
+msgid "Plugin"
+msgstr ""
+
+#: includes/class-snaps-admin.php:640
+#: includes/class-snaps-admin.php:652
+msgid "Safe Update"
+msgstr ""
+
+#: includes/class-snaps-admin.php:641
+#: includes/class-snaps-admin.php:653
+msgid "Snapshot only"
+msgstr ""
+
+#: includes/class-snaps-admin.php:647
+msgid "Theme"
+msgstr ""
+
+#: includes/class-snaps-admin.php:659
+msgid "WordPress core"
+msgstr ""
+
+#: includes/class-snaps-admin.php:663
+msgid "Core safe-update is not in the MVP — update core from Dashboard > Updates. Auto-snapshot still protects the database."
+msgstr ""
+
+#: includes/class-snaps-admin.php:668
+msgid "Safe Update All (plugins + themes)"
+msgstr ""
+
+#: includes/class-snaps-admin.php:671
+msgid "Latest snapshots"
+msgstr ""
+
+#: includes/class-snaps-admin.php:673
+msgid "View all snapshots →"
+msgstr ""
+
+#: includes/class-snaps-admin.php:676
+msgid "SnapSafe Updates Pro — coming soon"
+msgstr ""
+
+#: includes/class-snaps-admin.php:677
+msgid "The free version above is complete: snapshots, Safe Update, advisory health checks, manual restore, log, and email alerts. Planned for Pro: automatic rollback on a failed health check, visual screenshot diffing, scheduled safe updates, and a WooCommerce checkout test."
+msgstr ""
+
+#: includes/class-snaps-admin.php:683
+msgid "Restoring a snapshot also restores the database to the snapshot moment."
+msgstr ""
+
+#: includes/class-snaps-admin.php:683
+msgid "Posts, orders, comments and settings changed after the snapshot will be lost. That is the right trade-off for a broken update — but do not restore casually."
+msgstr ""
+
+#: includes/class-snaps-admin.php:688
+msgid "Update log"
+msgstr ""
+
+#: includes/class-snaps-admin.php:690
+msgid "No log entries yet."
+msgstr ""
+
+#: includes/class-snaps-admin.php:693
+msgid "Time"
+msgstr ""
+
+#: includes/class-snaps-admin.php:693
+msgid "Result"
+msgstr ""
+
+#: includes/class-snaps-admin.php:693
+msgid "Details"
+msgstr ""
+
+#: includes/class-snaps-admin.php:715
+msgid "Auto-snapshot before updates"
+msgstr ""
+
+#: includes/class-snaps-admin.php:716
+msgid "Snapshot plugins/themes automatically before any update — even updates started from Dashboard > Updates."
+msgstr ""
+
+#: includes/class-snaps-admin.php:719
+msgid "Key pages to health-check"
+msgstr ""
+
+#: includes/class-snaps-admin.php:720
+msgid "One URL per line. Homepage and login are always checked."
+msgstr ""
+
+#: includes/class-snaps-admin.php:723
+msgid "Alert email"
+msgstr ""
+
+#: includes/class-snaps-admin.php:727
+msgid "Snapshots to keep"
+msgstr ""
+
+#: includes/class-snaps-admin.php:728
+msgid "Oldest snapshots are deleted automatically."
+msgstr ""
+
+#: includes/class-snaps-admin.php:731
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-snaps-admin.php:733
+msgid "Storage"
+msgstr ""
+
+#. translators: %s: snapshot storage directory
+#: includes/class-snaps-admin.php:737
+#, php-format
+msgid "Snapshots are stored in: %s"
+msgstr ""
+
+#: includes/class-snaps-admin.php:753
+msgid "No snapshots yet. Use “Snapshot only” or “Safe Update” to create one."
+msgstr ""
+
+#: includes/class-snaps-admin.php:758
+msgid "ID"
+msgstr ""
+
+#: includes/class-snaps-admin.php:758
+msgid "From → To"
+msgstr ""
+
+#: includes/class-snaps-admin.php:758
+msgid "Created"
+msgstr ""
+
+#: includes/class-snaps-admin.php:758
+msgid "Size"
+msgstr ""
+
+#: includes/class-snaps-admin.php:758
+msgid "Status"
+msgstr ""
+
+#: includes/class-snaps-admin.php:767
+msgid "files"
+msgstr ""
+
+#: includes/class-snaps-admin.php:770
+msgid "Restore"
+msgstr ""
+
+#: includes/class-snaps-admin.php:771
+msgid "Delete"
+msgstr ""
+
+#: includes/class-snaps-health.php:49
+msgid "Homepage"
+msgstr ""
+
+#: includes/class-snaps-health.php:52
+msgid "Login page"
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-snaps-health.php:154
+#, php-format
+msgid "Server error (HTTP %d)."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-snaps-health.php:168
+#, php-format
+msgid "HTTP %d."
+msgstr ""
+
+#: includes/class-snaps-health.php:180
+msgid "Empty response body (possible white screen)."
+msgstr ""
+
+#. translators: %s: fatal-error marker text found in the page
+#: includes/class-snaps-health.php:193
+#, php-format
+msgid "Page contains fatal-error marker: \"%s\"."
+msgstr ""
+
+#. translators: %1$d: HTTP status code, %2$s: response size
+#: includes/class-snaps-health.php:207
+#, php-format
+msgid "HTTP %1$d, %2$s received."
+msgstr ""
+
+#: includes/class-snaps-health.php:237
+#: includes/class-snaps-health.php:270
+#: includes/class-snaps-health.php:286
+msgid "Error log"
+msgstr ""
+
+#: includes/class-snaps-health.php:240
+msgid "No error log file found or readable — skipped."
+msgstr ""
+
+#. translators: %1$s: log file name, %2$s: fatal-error marker
+#: includes/class-snaps-health.php:275
+#, php-format
+msgid "New fatal in %1$s: \"%2$s\"."
+msgstr ""
+
+#: includes/class-snaps-health.php:289
+msgid "No new fatal errors in the last 2 minutes."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:38
+msgid "Snapshot not found."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:53
+msgid "Snapshot database file is missing — files were restored, database was not."
+msgstr ""
+
+#. translators: %1$d: snapshot id, %2$s: item name, %3$s: " + database" or " only — database kept as-is"
+#: includes/class-snaps-rollback.php:110
+#, php-format
+msgid "Snapshot #%1$d restored for %2$s (files%3$s)."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:113
+msgid " + database"
+msgstr ""
+
+#: includes/class-snaps-rollback.php:113
+msgid " only — database kept as-is"
+msgstr ""
+
+#: includes/class-snaps-rollback.php:179
+msgid "Invalid snapshot slug — path traversal is not allowed."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:186
+msgid "Snapshot folder is outside the snapshots directory — refusing to restore."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:193
+msgid "Snapshot archive is missing or outside the snapshot folder."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:196
+msgid "Restoring snapshots needs the PHP ZipArchive extension, which is not available on this server."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:201
+msgid "Could not resolve a safe restore target for this item."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:207
+msgid "Could not open the snapshot archive."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:218
+msgid "Snapshot archive contains an unsafe file path — refusing to restore."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:224
+msgid "Snapshot archive is empty."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:232
+msgid "Could not create a staging folder for the restore."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:237
+msgid "Could not extract the snapshot archive."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:271
+msgid "No files were restored from the snapshot."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:365
+msgid "Database dump file is not readable."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:372
+msgid "Refusing to restore: database file is outside the snapshots directory."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:377
+msgid "Database dump file is empty."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:382
+msgid "Refusing to restore: file is not a SnapSafe Updates database snapshot."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:387
+msgid "Could not parse the database dump."
+msgstr ""
+
+#: includes/class-snaps-rollback.php:414
+msgid "Refused unsafe statement in database dump: "
+msgstr ""
+
+#. translators: %1$d: statements executed, %2$d: errors, %3$s: first error
+#: includes/class-snaps-rollback.php:444
+#, php-format
+msgid "Database restore finished with %1$d statements executed and %2$d errors. First error: %3$s"
+msgstr ""
+
+#: includes/class-snaps-snapshot.php:289
+msgid "Invalid item slug — path traversal is not allowed."
+msgstr ""
+
+#: includes/class-snaps-snapshot.php:306
+msgid "Snapshot directory is not writable."
+msgstr ""
+
+#: includes/class-snaps-snapshot.php:310
+msgid "Snapshots need the PHP ZipArchive extension, which is not available on this server."
+msgstr ""
+
+#: includes/class-snaps-snapshot.php:319
+msgid "Could not create snapshot folder."
+msgstr ""
+
+#: includes/class-snaps-snapshot.php:332
+msgid "Could not create the snapshot archive."
+msgstr ""
+
+#: includes/class-snaps-snapshot.php:346
+msgid "No files were found to snapshot."
+msgstr ""
+
+#: includes/class-snaps-snapshot.php:356
+msgid "Database dump failed. Snapshot was not created."
+msgstr ""
+
+#: includes/class-snaps-snapshot.php:381
+msgid "Could not record the snapshot in the database."
+msgstr ""
+
+#. translators: %1$d: snapshot id, %2$s: item name, %3$d: file count, %4$s: database size
+#: includes/class-snaps-snapshot.php:392
+#, php-format
+msgid "Snapshot #%1$d created for %2$s (%3$d files, DB %4$s)."
+msgstr ""
+
+#. translators: %d: snapshot id
+#: includes/class-snaps-snapshot.php:469
+#, php-format
+msgid "Snapshot #%d deleted."
+msgstr ""
+
+#: includes/class-snaps-snapshot.php:615
+msgid "Could not read the snapshot staging folder during restore."
+msgstr ""
+
+#. translators: %d: number of files that failed to copy
+#: includes/class-snaps-snapshot.php:646
+#, php-format
+msgid "Restore failed: %d file(s) could not be copied. The restore is incomplete — check the snapshot and try again."
+msgstr ""

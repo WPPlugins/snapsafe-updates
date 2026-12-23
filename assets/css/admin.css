@@ -1,0 +1,63 @@
+/* SnapSafe Updates admin styles — v1.0.0 */
+.snaps-wrap .snaps-version {
+    font-size: 13px;
+    color: #666;
+    background: #eef2f7;
+    border: 1px solid #d5dce6;
+    border-radius: 3px;
+    padding: 2px 8px;
+    vertical-align: middle;
+}
+.snaps-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 16px 0;
+}
+.snaps-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    padding: 12px 16px;
+    min-width: 160px;
+    flex: 1 1 160px;
+}
+.snaps-card strong {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    color: #666;
+    margin-bottom: 4px;
+}
+.snaps-card span {
+    font-size: 16px;
+    font-weight: 600;
+}
+.snaps-notice {
+    margin: 12px 0;
+    padding: 10px 14px;
+    border-left: 4px solid #2271b1;
+    background: #fff;
+}
+.snaps-notice.snaps-success {
+    border-left-color: #00a32a;
+}
+.snaps-notice.snaps-error {
+    border-left-color: #d63638;
+}
+.snaps-wrap .button:disabled {
+    opacity: .55;
+    cursor: wait;
+}
+.snaps-pro-box {
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    padding: 12px 16px;
+    margin-top: 24px;
+    max-width: 720px;
+}
+.snaps-pro-box h2 {
+    margin-top: 0;
+}
